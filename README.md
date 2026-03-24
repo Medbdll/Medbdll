@@ -68,7 +68,7 @@ I'm **Mohamed Boudlal**, a 23-year-old Full Stack Developer and Systems & Networ
 
 ## 🚀 Featured Projects
 
-### 🎮 [VORTOX — E-Commerce Platform](https://github.com)
+### 🎮 [VORTOX — E-Commerce Platform](https://application-web-e-commerce-monolithique.onrender.com/)
 > *Gaming marketplace built with Laravel, Livewire & Tailwind CSS*
 
 A full-featured e-commerce platform designed for gamers, featuring:
